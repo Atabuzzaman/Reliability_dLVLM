@@ -75,12 +75,7 @@ If you find this work useful, please cite:
 ```bibtex
 @inproceedings{atabuzzaman-thomas-2026-reliability,
     title = "Reliability Challenges in Diffusion Vision{--}Language Models",
-    author = "Atabuzzaman, Md.  and
-      Thomas, Chris",
-    editor = "Lee, Hung-Yi  and
-      Dev, Sunipa  and
-      Li, Jessy  and
-      Elliott, Desmond",
+    author = "Atabuzzaman, Md.  and  Thomas, Chris",
     booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
     month = oct,
     year = "2026",
